@@ -177,6 +177,9 @@
   .relative {
     position: relative;
   }
+  .static {
+    position: static;
+  }
   .z-10 {
     z-index: 10;
   }
@@ -266,6 +269,9 @@
   }
   .ml-20 {
     margin-left: calc(var(--spacing) * 20);
+  }
+  .block {
+    display: block;
   }
   .flex {
     display: flex;
